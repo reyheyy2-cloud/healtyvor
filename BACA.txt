@@ -1,0 +1,3 @@
+Build (butuh JDK 25): gradlew.bat build  atau  ./gradlew build
+Hasil: build/libs/healtyvor-1.0.0.jar -> taruh di folder mods bareng Fabric API 26.3 (client aja).
+Tombol O: heart ON/OFF.

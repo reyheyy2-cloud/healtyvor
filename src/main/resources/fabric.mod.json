@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "healtyvor",
+  "version": "1.0.0",
+  "name": "Healtyvor",
+  "environment": "client",
+  "entrypoints": { "client": ["healtyvor.client.HealtyvorClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
